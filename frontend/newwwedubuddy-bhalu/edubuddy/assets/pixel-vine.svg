@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="500" viewBox="0 0 240 500">
+<g shape-rendering="crispEdges" opacity=".86">
+  <path d="M176 0h12v52h-12v36h-12v48h12v34h-12v42h-12v36h12v42h-12v42h-12v42h12v36h-12v48h-12v34h12v28h-12v20h-12v-20h12v-28h-12v-34h12v-48h12v-36h-12v-42h12v-42h12v-36h-12v-42h12v-34h12v-48h12V52h12V0z" fill="#659462" opacity=".18"/>
+  <g fill="#659462">
+    <rect x="164" y="62" width="12" height="12"/><rect x="152" y="74" width="12" height="12"/><rect x="176" y="74" width="12" height="12"/>
+    <rect x="140" y="154" width="12" height="12"/><rect x="128" y="166" width="12" height="12"/><rect x="152" y="166" width="12" height="12"/>
+    <rect x="128" y="250" width="12" height="12"/><rect x="116" y="262" width="12" height="12"/><rect x="140" y="262" width="12" height="12"/>
+    <rect x="116" y="354" width="12" height="12"/><rect x="104" y="366" width="12" height="12"/><rect x="128" y="366" width="12" height="12"/>
+  </g>
+  <g fill="#659462" opacity=".48">
+    <rect x="188" y="106" width="12" height="12"/><rect x="200" y="118" width="12" height="12"/><rect x="188" y="130" width="12" height="12"/>
+    <rect x="92" y="206" width="12" height="12"/><rect x="80" y="218" width="12" height="12"/><rect x="92" y="230" width="12" height="12"/>
+    <rect x="152" y="302" width="12" height="12"/><rect x="164" y="314" width="12" height="12"/><rect x="152" y="326" width="12" height="12"/>
+  </g>
+  <g fill="#CDB2DB" opacity=".55"><rect x="72" y="146" width="10" height="10"/><rect x="82" y="136" width="10" height="10"/><rect x="92" y="146" width="10" height="10"/><rect x="82" y="156" width="10" height="10"/>
+  <rect x="194" y="278" width="10" height="10"/><rect x="204" y="268" width="10" height="10"/><rect x="214" y="278" width="10" height="10"/><rect x="204" y="288" width="10" height="10"/></g>
+  <g fill="#FEF6F4" opacity=".9"><rect x="52" y="328" width="12" height="12"/><rect x="64" y="316" width="12" height="12"/><rect x="76" y="328" width="12" height="12"/><rect x="64" y="340" width="12" height="12"/></g>
+</g></svg>

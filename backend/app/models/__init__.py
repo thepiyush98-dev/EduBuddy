@@ -1,0 +1,86 @@
+from app.models.user import (
+    ContextConsent,
+    UserRegister,
+    UserLogin,
+    UserProfileUpdate,
+    ChangePasswordRequest,
+    PlanUpdateRequest,
+)
+from app.models.study import (
+    CreateStudyMaterialRequest,
+    StudySummarizeRequest,
+    StudyMCQRequest,
+    ExplainTopicRequest,
+    RevisionMaterialRequest,
+)
+from app.models.assessment import (
+    TestSubmission,
+    GenerateFromMaterialRequest,
+    TargetedPracticeRequest,
+)
+from app.models.growth import (
+    TaskCreate,
+    TaskUpdate,
+    DoItTomorrowRequest,
+    GoalCreate,
+    GoalUpdate,
+    HabitCreate,
+    HabitCheckinRequest,
+    FocusSessionCreate,
+    ReflectionCreate,
+    StudyPlanRequest,
+)
+from app.models.resources import ResourceRecommendRequest, SaveResourceRequest
+from app.models.interests import InterestDiscoverRequest, BookmarkInterestRequest
+from app.models.career import (
+    TargetCareerPathRequest,
+    CareerSkillCreate,
+    CareerSkillUpdate,
+    PortfolioProjectCreate,
+    PortfolioProjectUpdate,
+    CareerGuidanceRequest,
+    ResumeReviewRequest,
+    InterviewPrepRequest,
+)
+from app.models.mentor import ChatRequest, XPEventRequest
+
+__all__ = [
+    "ContextConsent",
+    "UserRegister",
+    "UserLogin",
+    "UserProfileUpdate",
+    "ChangePasswordRequest",
+    "PlanUpdateRequest",
+    "CreateStudyMaterialRequest",
+    "StudySummarizeRequest",
+    "StudyMCQRequest",
+    "ExplainTopicRequest",
+    "RevisionMaterialRequest",
+    "TestSubmission",
+    "GenerateFromMaterialRequest",
+    "TargetedPracticeRequest",
+    "TaskCreate",
+    "TaskUpdate",
+    "DoItTomorrowRequest",
+    "GoalCreate",
+    "GoalUpdate",
+    "HabitCreate",
+    "HabitCheckinRequest",
+    "FocusSessionCreate",
+    "ReflectionCreate",
+    "StudyPlanRequest",
+    "ResourceRecommendRequest",
+    "SaveResourceRequest",
+    "InterestDiscoverRequest",
+    "BookmarkInterestRequest",
+    "TargetCareerPathRequest",
+    "CareerSkillCreate",
+    "CareerSkillUpdate",
+    "PortfolioProjectCreate",
+    "PortfolioProjectUpdate",
+    "CareerGuidanceRequest",
+    "ResumeReviewRequest",
+    "InterviewPrepRequest",
+    "ChatRequest",
+    "XPEventRequest",
+]

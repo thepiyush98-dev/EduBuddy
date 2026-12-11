@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EduBuddy — Student Growth Ecosystem</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body data-route="home">
+  <!-- Ambient Pixel-Botanical Environment (Corner-anchored, non-obstructive) -->
+  <div class="botanical-env" aria-hidden="true">
+    <div class="vine-corner vine-top-right"></div>
+    <svg class="vine-corner vine-bottom-left" viewBox="0 0 64 64" shape-rendering="crispEdges">
+      <rect x="6" y="42" width="4" height="16" fill="var(--green)" opacity="0.55"/>
+      <rect x="10" y="34" width="4" height="12" fill="var(--green)" opacity="0.45"/>
+      <rect x="2" y="38" width="4" height="4" fill="var(--green)" opacity="0.7"/>
+      <rect x="14" y="30" width="4" height="4" fill="var(--green)" opacity="0.7"/>
+      <rect x="14" y="42" width="4" height="4" fill="var(--lav)" opacity="0.8"/>
+      <rect x="18" y="38" width="4" height="4" fill="var(--lav)" opacity="0.8"/>
+      <rect x="14" y="38" width="4" height="4" fill="var(--surface2)" opacity="0.9"/>
+      <rect x="22" y="50" width="6" height="4" fill="var(--green)" opacity="0.4"/>
+      <rect x="28" y="46" width="4" height="4" fill="var(--lav)" opacity="0.6"/>
+    </svg>
+  </div>
+
+  <div class="shell">
+    <header class="topbar">
+      <button type="button" class="brand" id="brandHome" aria-label="EduBuddy Home">
+        <img class="brand-mark" src="assets/edubuddy-cap.png" alt="">
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-copy"><span class="brandname"><span class="brand-edu">Edu</span><span class="brand-buddy">Buddy</span></span><span class="brand-tagline">One Buddy. Endless Possibilities.</span></span>
+      </button>
+
+      <nav class="nav" aria-label="Main navigation">
+        <button type="button" class="active" data-route-btn="home">Home</button>
+        <button type="button" data-route-btn="study">Smart Study</button>
+        <button type="button" data-route-btn="growth">Personal Growth</button>
+        <button type="button" data-route-btn="discover">Discover</button>
+        <button type="button" data-route-btn="career">Career</button>
+        <button type="button" data-route-btn="mentor">AI Mentor</button>
+        <button type="button" data-route-btn="garden">My Garden</button>
+      </nav>
+
+      <div class="top-actions">
+        <button type="button" class="secondary" id="authStatusBtn" style="padding:7px 12px;font-size:0.8rem" title="Backend Account & Cloud Sync">Sign In</button>
+        <button type="button" class="xp-pill" data-route-btn="garden" title="Open Living Garden">
+          <span id="topbarGardenStage">🌿</span>
+          <span id="topbarXp">240 XP</span>
+        </button>
+        <button type="button" class="iconbtn" id="settingsBtn" title="Settings & Themes" aria-label="Settings and Themes">⚙</button>
+        <button type="button" class="avatar" id="avatarBtn" title="Profile & Preferences" aria-label="Profile">CL</button>
+      </div>
+    </header>
+
+    <main id="mainContent">
+      <section class="pageview" id="view-login"></section>
+      <section class="pageview active" id="view-home"></section>
+      <section class="pageview" id="view-study"></section>
+      <section class="pageview" id="view-growth"></section>
+      <section class="pageview" id="view-discover"></section>
+      <section class="pageview" id="view-career"></section>
+      <section class="pageview" id="view-mentor"></section>
+      <section class="pageview" id="view-garden"></section>
+      <section class="pageview" id="view-settings"></section>
+    </main>
+
+    <footer class="footer">
+      <span>© EduBuddy · Student Growth Ecosystem (Frontend Demo)</span>
+      <span>Study · Grow · Explore · Build · Reflect 🌱</span>
+    </footer>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <button type="button" class="active" data-route-btn="home"><span class="m-ico">🏠</span>Home</button>
+    <button type="button" data-route-btn="study"><span class="m-ico">📘</span>Study</button>
+    <button type="button" data-route-btn="growth"><span class="m-ico">⏳</span>Growth</button>
+    <button type="button" data-route-btn="discover"><span class="m-ico">🔭</span>Discover</button>
+    <button type="button" data-route-btn="career"><span class="m-ico">🛠️</span>Career</button>
+    <button type="button" data-route-btn="mentor"><span class="m-ico">🌿</span>Mentor</button>
+  </nav>
+
+  <!-- Floating Quick AI Mentor (Selective Glassmorphism) -->
+  <button type="button" class="floating-mentor-btn" id="floatingMentorBtn" aria-label="Quick AI Mentor">
+    <span>🌿</span><span>Ask Mentor</span>
+  </button>
+  <div class="floating-mentor-popover" id="floatingMentorPopover" role="dialog" aria-label="Quick AI Mentor"></div>
+
+  <!-- Accessible Modal Dialog -->
+  <div class="overlay" id="modalOverlay">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <h2 id="modalTitle">Dialog</h2>
+        <button type="button" class="close" id="closeModal" aria-label="Close modal">×</button>
+      </div>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Saved!</div>
+
+  <script defer src="js/data.js"></script>
+  <script defer src="js/state.js"></script>
+  <script defer src="js/ui.js"></script>
+  <script defer src="js/api.js"></script>
+  <script defer src="js/garden.js"></script>
+  <script defer src="js/views-login.js"></script>
+  <script defer src="js/views-home.js"></script>
+  <script defer src="js/views-study.js"></script>
+  <script defer src="js/views-growth.js"></script>
+  <script defer src="js/views-discover.js"></script>
+  <script defer src="js/views-career.js"></script>
+  <script defer src="js/views-mentor.js"></script>
+  <script defer src="js/views-garden-profile.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>

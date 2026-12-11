@@ -1,0 +1,89 @@
+/* ==========================================================================
+   GENX DESIGN SYSTEM — TOKENS & THEMES
+   Preserves all 6 Genix/GenX theme families with accessible contrast tokens.
+   ========================================================================== */
+
+:root {
+  /* Default: Bhalu */
+  --bg: #F5FAF5;
+  --surface: #FFFFFF;
+  --surface2: #FEF6F4;
+  --ink: #4A4B4B;
+  --muted: #6C736C;
+  --line: #E3EAE1;
+  --green: #659462;
+  --deep: #344E32;
+  --brown: #63443C;
+  --lav: #CDB2DB;
+
+  /* Semantic & derived surfaces */
+  --hero-bg: #63443C;
+  --hero-ink: #FFFFFF;
+  --hero-muted: #F2E7E3;
+  --hero-btn-bg: #DCEBD8;
+  --hero-btn-ink: #344E32;
+  --accent-ink: #FFFFFF;
+
+  --soft-green: #E8F2E6;
+  --soft-lav: #F3ECF8;
+  --soft-warm: #FAF0EC;
+
+  --ok: #3B7338;
+  --ok-bg: #E7F3E6;
+  --warn: #9A6324;
+  --warn-bg: #FDF3E3;
+  --danger: #B34B40;
+  --danger-bg: #FCECE9;
+
+  /* Soft Neumorphism tokens */
+  --neu-bg: var(--bg);
+  --neu-hi: rgba(255, 255, 255, 0.88);
+  --neu-lo: rgba(48, 67, 48, 0.11);
+  --neu-raised: 6px 6px 14px var(--neu-lo), -5px -5px 12px var(--neu-hi);
+  --neu-inset: inset 3px 3px 7px var(--neu-lo), inset -3px -3px 7px var(--neu-hi);
+
+  /* Selective Glassmorphism (Mentor popover, notifications, floating actions) */
+  --glass-bg: rgba(255, 255, 255, 0.84);
+  --glass-border: rgba(255, 255, 255, 0.65);
+
+  /* Neo-Brutalist accent (Badges, XP chips, milestone pills) */
+  --brutal-shadow: 3px 3px 0px var(--deep);
+
+  /* Elevation & Geometry */
+  --shadow-sm: 0 3px 12px rgba(40, 55, 40, 0.04);
+  --shadow: 0 12px 32px rgba(40, 55, 40, 0.07);
+  --shadow-lg: 0 24px 64px rgba(32, 46, 32, 0.16);
+
+  --radius-xs: 10px;
+  --radius-sm: 14px;
+  --radius: 20px;
+  --radius-lg: 26px;
+
+  /* Spacing scale */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+
+  /* Typography */
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "Fira Code", monospace;
+  --font-scale: 1;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.2, 0.75, 0.2, 1);
+  --ease-spring: cubic-bezier(0.22, 1.15, 0.36, 1);
+  --t-fast: 160ms;
+  --t-med: 260ms;
+}
+
+/* Text density / font-scale helper */
+[data-font-scale="large"] {
+  --font-scale: 1.07;
+}
+[data-font-scale="compact"] {
+  --font-scale: 0.95;
+}
